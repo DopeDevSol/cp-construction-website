@@ -38,7 +38,7 @@ happycdcp@hotmail.com. Craig must click **Activate** once (check junk folder) �
 request lands in his inbox as a formatted email with the customer's reply-to address.
 
 ## Before going live — content to confirm with the client
-- Stats strip (100% locally owned, 9+ specialist services, 24h reply target, 1 point of contact)
+- Stats strip (100% locally owned, 8 core services, 24h reply target, 1 point of contact)
 - Licensing/accreditations (LBP, Master Builders, etc.) — add if applicable
 - Replace stock photos in `assets/images/gallery/` with real CP Construction project photos when available
   (stock images are from Unsplash, free for commercial use)

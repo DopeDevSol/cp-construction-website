@@ -11,7 +11,7 @@
     // The very first submission sends a one-time activation email to this address.
     email: 'happycdcp@hotmail.com',
     business: 'CP Construction Ltd',
-    typeWords: ['custom homes', 'home makeovers', 'additions', 'kitchens', 'bathrooms', 'pergolas', 'handyman jobs'],
+    typeWords: ['custom homes', 'home makeovers', 'additions', 'kitchens', 'bathrooms', 'handyman jobs'],
   };
 
   const $ = (s, c = document) => c.querySelector(s);
