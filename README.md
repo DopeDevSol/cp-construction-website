@@ -28,7 +28,8 @@ assets/
 - Custom cursor + magnetic buttons (desktop only)
 - Quote form + "Get a Free Quote" pop-up modal → emails Craig directly
 - Sticky Call / Free Quote bar on mobile, back-to-top progress ring
-- Fully responsive, reduced-motion friendly, SEO meta + LocalBusiness schema
+- Fully responsive with a centre-aligned mobile layout, reduced-motion friendly, SEO meta + LocalBusiness schema
+- All copy written specifically for CP Construction ("The CP Standard" voice): no shared template text
 
 ## Quote form → email (IMPORTANT: one-time activation)
 Forms are sent via [FormSubmit](https://formsubmit.co) to **happycdcp@hotmail.com** (set in `assets/js/main.js` → `CONFIG.email`).
@@ -37,7 +38,7 @@ happycdcp@hotmail.com. Craig must click **Activate** once (check junk folder) �
 request lands in his inbox as a formatted email with the customer's reply-to address.
 
 ## Before going live — content to confirm with the client
-- Stats strip (100% Canterbury owned, 9+ services, 24h quote response, 1:1 with director)
+- Stats strip (100% locally owned, 9+ specialist services, 24h reply target, 1 point of contact)
 - Licensing/accreditations (LBP, Master Builders, etc.) — add if applicable
 - Replace stock photos in `assets/images/gallery/` with real CP Construction project photos when available
   (stock images are from Unsplash, free for commercial use)

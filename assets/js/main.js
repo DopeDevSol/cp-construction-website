@@ -11,7 +11,7 @@
     // The very first submission sends a one-time activation email to this address.
     email: 'happycdcp@hotmail.com',
     business: 'CP Construction Ltd',
-    typeWords: ['new homes', 'renovations', 'extensions', 'kitchens', 'bathrooms', 'decks', 'commercial spaces'],
+    typeWords: ['custom homes', 'home makeovers', 'additions', 'kitchens', 'bathrooms', 'pergolas', 'shop fit-outs'],
   };
 
   const $ = (s, c = document) => c.querySelector(s);
@@ -287,7 +287,7 @@
       if (data._honey) return; // bot
       delete data._honey;
       const payload = {
-        _subject: `New Quote Request – ${data.project_type || 'Website'} – ${data.name}`,
+        _subject: `CP Website Enquiry – ${data.project_type || 'General'} – ${data.name}`,
         _template: 'table',
         _captcha: 'false',
         _replyto: data.email,
@@ -314,7 +314,7 @@
         if (!res.ok || String(json.success) !== 'true') throw new Error(json.message || 'Request failed');
         form.reset();
         status.classList.add('is-success');
-        status.innerHTML = `<span>✓</span><span><strong>Thanks ${escapeHtml(data.name.split(' ')[0])}!</strong> Your request has been sent to Craig. We'll be in touch shortly.</span>`;
+        status.innerHTML = `<span>✓</span><span><strong>Thanks ${escapeHtml(data.name.split(' ')[0])}!</strong> Craig has your enquiry and will be in contact soon.</span>`;
         if (form.closest('#quoteModal')) setTimeout(() => { closeModal(); status.className = 'form-status'; }, 3500);
       } catch (err) {
         const body = encodeURIComponent(Object.entries(payload).filter(([k]) => !k.startsWith('_')).map(([k, v]) => `${k}: ${v}`).join('\n'));

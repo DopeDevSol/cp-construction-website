@@ -608,3 +608,81 @@ a.contact-item:hover { border-color: rgba(217, 165, 91, 0.45); background: rgba(
 
 /* Keep logo + close button above the open mobile menu */
 .menu-open .header { z-index: 106; background: transparent; border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; transform: none; }
+
+/* ==========================================================================
+   Mobile & tablet: centre-aligned layout
+   ========================================================================== */
+@media (max-width: 900px) {
+  /* Headings & labels */
+  .section-head, .section-head--split { text-align: center; justify-items: center; }
+  .section-head .lead, .lead { margin-inline: auto; }
+  .eyebrow { justify-content: center; }
+  .eyebrow::after { content: ""; width: 34px; height: 1px; background: var(--gold-grad); }
+  .h-section, .h-display { margin-inline: auto; }
+
+  /* Hero */
+  .hero { align-items: center; text-align: center; padding-bottom: 40px; }
+  .hero__title { margin-inline: auto; }
+  .hero__row { flex-direction: column; align-items: center; gap: 28px; }
+  .hero__sub { margin-inline: auto; }
+  .hero__ctas { justify-content: center; width: 100%; }
+  .hero__ctas .btn { flex: 1 1 220px; max-width: 340px; }
+  .hero__shade { background: linear-gradient(180deg, rgba(7,7,7,0.75) 0%, rgba(7,7,7,0.55) 45%, rgba(7,7,7,0.75) 75%, var(--black) 100%); }
+
+  /* Statement */
+  .statement { text-align: center; }
+  .statement__text { margin-inline: auto; }
+  .statement__meta { flex-direction: column; justify-content: center; gap: 24px; }
+  .statement__sig { flex-direction: column; text-align: center; gap: 12px; }
+
+  /* About */
+  .about__grid > div:last-child { text-align: center; }
+  .about__list { grid-template-columns: 1fr; justify-items: center; }
+  .about__list li { justify-content: center; text-align: left; }
+  .about__grid [style*="display:flex"] { justify-content: center; }
+  .about__badge { left: calc(50% - 60px); bottom: -40px; }
+  .about__visual { margin-bottom: 40px; }
+
+  /* Services */
+  .service-card__body { text-align: center; }
+  .service-card .bar { margin-inline: auto; width: 60%; }
+
+  /* Process: stacked & centred */
+  .process__line { display: none; }
+  .step { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0; }
+  .step p { max-width: 36ch; margin-inline: auto; }
+  .process__wrap { gap: 48px; }
+
+  /* Projects */
+  .filters { justify-content: center; }
+  .projects__note { flex-direction: column; text-align: center; justify-content: center; }
+  .project__info { justify-content: center; text-align: center; }
+
+  /* Why */
+  .why__sticky { text-align: center; }
+  .why-card { text-align: center; justify-items: center; }
+  .why-card__icon { margin-inline: auto; }
+
+  /* Quote / contact */
+  .quote__grid > div:first-child { text-align: center; }
+  .contact-item { flex-direction: column; text-align: center; gap: 12px; }
+  a.contact-item:hover { transform: translateY(-4px); }
+  .promise { text-align: center; }
+  .form-card > h3, .form-card > p { text-align: center; }
+  .field .label, .field > label { text-align: center; }
+  .chips { justify-content: center; }
+  .form-foot { flex-direction: column; justify-content: center; text-align: center; }
+  .form-foot small { justify-content: center; }
+
+  /* FAQ */
+  .faq__grid > div:first-child { text-align: center; }
+  .faq-q { flex-direction: column; justify-content: center; text-align: center; gap: 14px; padding: 24px 0; }
+  .faq-a p { text-align: center; padding: 0 0 26px; }
+
+  /* Footer */
+  .footer__top { grid-template-columns: 1fr 1fr; text-align: center; }
+  .footer__brand img { margin-inline: auto; }
+  .footer__brand p { margin-inline: auto; }
+  .footer__contact { grid-column: 1 / -1; }
+  .footer__bottom { justify-content: center; text-align: center; flex-direction: column; gap: 8px; }
+}
