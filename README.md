@@ -1,6 +1,6 @@
 # CP Construction Ltd — Website
 
-Premium one-page website for **CP Construction Ltd**, Christchurch / Canterbury builders.
+Premium one-page website for **CP Construction Ltd**, Canterbury builders: residential builds, renovations and handyman work.
 Director: Craig Primmer · 027 623 7785 · happycdcp@hotmail.com
 
 ## Folder structure
